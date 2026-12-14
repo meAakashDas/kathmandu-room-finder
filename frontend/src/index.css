@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0071E3;
+  --color-accent: #2997FF;
+  --color-accent-hover: #0066CC;
+  --color-accent-badge: #B64400;
+  --color-canvas: #FFFFFF;
+  --color-surface: #F5F5F7;
+  --color-surface-raised: #EBEBED;
+  --color-ink: #000000;
+  --color-body: #1D1D1F;
+  --color-muted: #6E6E73;
+  --color-faint: #86868B;
+  --color-hairline: #D2D2D7;
+  --color-dark-button: #161617;
+  --font-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-body: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  color: var(--color-body);
+  background-color: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-size: 17px;
+  line-height: 1.47;
+  letter-spacing: -0.37px;
+}
+
+::selection {
+  color: #000000;
+  background: #cce5ff;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a,
+  button {
+    transition: color 160ms ease, background-color 160ms ease,
+      border-color 160ms ease, opacity 160ms ease;
+  }
+}
